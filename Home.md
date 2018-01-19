@@ -1,4 +1,3 @@
-Welcome to the Aevilia-GB wiki!
-We're making a game. Hopefully it won't end up a "bad gam", as the hipsters say.
-...does this count as Charmy-level shitposting?
-Imma go do a TCRF thing. Maybe.
+Welcome to Aevilia's wiki ! It's as in-dev as the game, sorry.
+
+Please use the sidebar on your right to navigate the wiki !
