@@ -1,0 +1,29 @@
+# What emulator should I use ?
+
+You may have noticed that, on the file select screen, a little console is floating, along with a two-line name. This is actually some emulator detection !
+
+If the game displays `CONSOLE:`, then the emulator is good enough that is can't be differentiated from the actual console. (Except `CONSOLE: 3DS`. This one sucks.)
+
+If the game detected the emulator as such, then it will differentiate crappy ones from decent ones. **We do NOT recommend playing the game on a crappy emulator, but won't forbid you.** You can also play the game on a `DECENT` emulator, but keep in mind that it may be prone to emulation issues.
+
+With that said, below is our selection of emulators for different platforms. These are the emulators we use to play the game, and we strongly recommend using one of them. We aren't paid to advertise them, they are just good emulators.
+
+
+## Windows
+- [BGB](http://bgb.bircd.org) has a somewhat unintuitive GUI, but has extremely good accuracy and a powerful debugging interface, perfect if you want to analyze or mod the game.
+- [BizHawk](http://tasvideos.org/BizHawk.html) is a multiplatform emulator (similar to RetroArch) that has a slightly better GUI than BGB, and uses Gambatte (below) as its Game Boy emulation core.
+- [Gambatte](https://github.com/sinamas/gambatte)'s accuracy is on par with BGB's, and available **to be built from source** for Windows.
+
+Do NOT use VBA. You'll even get a message telling you that the emulator sucks every time the game starts.
+
+## Linux (and Mac)
+- [BGB](http://bgb.bircd.org) runs quite well on Wine.
+- [Gambatte](https://github.com/sinamas/gambatte) can also be built from source for these systems.
+
+## Android
+- [GBC.EMU](https://play.google.com/store/apps/details?id=com.explusalpha.GbcEmu) is based on Gambatte, by it's a paid app.
+- [Pizza Boy](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboy) is a free, very accurate and actively developed emulator. There's an enhanced [paid version](https://play.google.com/store/apps/details?id=it.dbtecno.pizzaboypro), too.
+
+## iOS
+- If you have Cydia, then you can install [GBC.EMU](http://apt.thebigboss.org/onepackage.php?bundleid=com.explusalpha.gbcemu) as well.
+- I don't know of any good GBC emulators on the App Store, so... sucks to be you, Apple !
