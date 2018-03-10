@@ -10,6 +10,7 @@ With that said, below is our selection of emulators for different platforms. The
 
 
 ## Windows
+- [SameBoy](https://sameboy.github.io/) has a nice GUI, is extremely accurate (at the time of writing this, it's the only emulator that Aevilia doesn't detect), and generally works very well. Perhaps its main downside is its CPU usage.
 - [BGB](http://bgb.bircd.org) has a somewhat unintuitive GUI, but has extremely good accuracy and a powerful debugging interface, perfect if you want to analyze or mod the game.
 - [BizHawk](http://tasvideos.org/BizHawk.html) is a multiplatform emulator (similar to RetroArch) that has a slightly better GUI than BGB, and uses Gambatte (below) as its Game Boy emulation core.
 - [Gambatte](https://github.com/sinamas/gambatte)'s accuracy is on par with BGB's, and available **to be built from source** for Windows.
@@ -17,6 +18,7 @@ With that said, below is our selection of emulators for different platforms. The
 Do NOT use VBA. You'll even get a message telling you that the emulator sucks every time the game starts.
 
 ## Linux (and Mac)
+- [SameBoy](https://sameboy.github.io/) runs natively on Linux (via SDL) and MacOS (via Cocoa).
 - [BGB](http://bgb.bircd.org) runs quite well on Wine.
 - [Gambatte](https://github.com/sinamas/gambatte) can also be built from source for these systems.
 
