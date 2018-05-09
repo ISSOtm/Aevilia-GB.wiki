@@ -15,7 +15,7 @@ With that said, below is our selection of emulators for different platforms. The
 - [BizHawk](http://tasvideos.org/BizHawk.html) is a multiplatform emulator (similar to RetroArch) that has a slightly better GUI than BGB, and uses Gambatte (below) as its Game Boy emulation core.
 - [Gambatte](https://github.com/sinamas/gambatte)'s accuracy is on par with BGB's, and available **to be built from source** for Windows.
 
-Do NOT use VBA. You'll even get a message telling you that the emulator sucks every time the game starts.
+Do NOT use VBA. You'll even get a message telling you that the emulator sucks every time the game starts. This includes non-stock strains of VBA, including VBA-RR and VBA-M.
 
 ## Linux (and Mac)
 - [SameBoy](https://sameboy.github.io/) runs natively on Linux (via SDL) and MacOS (via Cocoa).
@@ -28,4 +28,7 @@ Do NOT use VBA. You'll even get a message telling you that the emulator sucks ev
 
 ## iOS
 - If you have Cydia, then you can install [GBC.EMU](http://apt.thebigboss.org/onepackage.php?bundleid=com.explusalpha.gbcemu) as well.
-- I don't know of any good GBC emulators on the App Store, so... sucks to be you, Apple !
+- Apple forbids emulators from being on the App Store, so if you haven't gone through the jailbreak process, you can't play this game on iOS.
+
+##Cross-platform
+- [RetroArch](http://www.retroarch.com/) is a cross-platform emulator that runs on... pretty much EVERYTHING. It uses a modular-emulation system, so you can use Sameboy or Gamebatte on nearly any system.
