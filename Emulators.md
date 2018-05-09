@@ -2,7 +2,7 @@
 
 You may have noticed that, on the file select screen, a little console is floating, along with a two-line name. This is actually some emulator detection !
 
-If the game displays `CONSOLE:`, then the emulator is good enough that is can't be differentiated from the actual console. (Except `CONSOLE: 3DS`. This one sucks.)
+If the game displays `CONSOLE:`, then the emulator is good enough that is can't be differentiated from an actual GBC/GBA. (Except `CONSOLE: 3DS`. This one sucks.)
 
 If the game detected the emulator as such, then it will differentiate crappy ones from decent ones. **We do NOT recommend playing the game on a crappy emulator, but won't forbid you.** You can also play the game on a `DECENT` emulator, but keep in mind that it may be prone to emulation issues.
 
