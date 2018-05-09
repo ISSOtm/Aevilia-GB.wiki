@@ -30,5 +30,5 @@ Do NOT use VBA. You'll even get a message telling you that the emulator sucks ev
 - If you have Cydia, then you can install [GBC.EMU](http://apt.thebigboss.org/onepackage.php?bundleid=com.explusalpha.gbcemu) as well.
 - Apple forbids emulators from being on the App Store, so if you haven't gone through the jailbreak process, you can't play this game on iOS.
 
-##Cross-platform
+## Cross-platform
 - [RetroArch](http://www.retroarch.com/) is a cross-platform emulator that runs on... pretty much EVERYTHING. It uses a modular-emulation system, so you can use Sameboy or Gamebatte on nearly any system.
