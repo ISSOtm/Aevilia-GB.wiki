@@ -6,7 +6,7 @@ If the game displays `CONSOLE:`, then the emulator is good enough that is can't 
 
 If the game detected the emulator as such, then it will differentiate crappy ones from decent ones. **We do NOT recommend playing the game on a crappy emulator, but won't forbid you.** You can also play the game on a `DECENT` emulator, but keep in mind that it may be prone to emulation issues.
 
-With that said, below is our selection of emulators for different platforms. These are the emulators we use to play the game, and we strongly recommend using one of them. We aren't paid to advertise them, they are just good emulators.
+With that said, below is our selection of emulators for different platforms. These are the emulators we use to play (and sometimes fix) the game, and we strongly recommend using one of them. We aren't paid to advertise them, they are just good emulators.
 
 
 ## Windows
