@@ -16,7 +16,10 @@ If the text does not advance despite pressing either button, you're either using
 
 The former can be solved by [picking an item from this list.](http://github.com/ISSOtm/Aevilia-GB/wiki/Emulators)
 
-The latter can be solved by either reconfiguring your controls or rolling your hand around on the keyboard until it does work, then using those buttons instead.
+The latter can be solved by either reconfiguring your controls or rolling your hand around on the keyboard/controller until it does work, then using those buttons instead.
 
 ## I only have one save file ? I thought there were three !
 The game uses the largest amount of memory available for saving (128 kB). Unfortunately, a lot of emulators (and flashcarts !) seem to lack support for it, and instead provide only *a quarter* of the required size (32 kB). When that happens, Aevilia goes into a "compatibility mode", which sadly means you only get one save and no backup.
+
+## Why are you guys pushing better emulators so hard ? I like (insert bad emulator here) !
+That's your choice, but you're really not gonna enjoy all the problems that brings, which will make you not enjoy the game. We want you to enjoy our game. Do you see the issue here? :P
